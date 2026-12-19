@@ -1,0 +1,20 @@
+=== Lean 4.35.0 (-DwarningAsError=true) on PC1604.lean ===
+'PC1604.grazing_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC1604.forward_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC1604.projection_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC1604.arc_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC1604.flat_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC1604.shear_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC1604.quadratic_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC1604.reverse_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC1604.cut_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC1604.drift_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC1604.itinerary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC1604.uniform_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== Python offline verifier (python3 -I -B verify_pc1604.py) ===
+Exact chord checks {'AAA': 596, 'AAF': 244, 'AFA': 126, 'FAA': 104, 'FAF': 20, 'irrational': 358, 'join chords': 86}
+Observed cap transitions ['LLL', 'LLR', 'LRL', 'LRR', 'RLL', 'RLR', 'RRL', 'RRR']
+Exact itinerary tests 2187
+Rejected controls ['reversed drift', 'wrong flat sign', 'wrong kick']
+PASS (finite tests only)
